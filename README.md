@@ -22,9 +22,6 @@ A real-time cricket match centre. An always-live demo match (`demo`) bowls a bal
 | M5 Chat with 5 messages per 10 seconds and AI moderation (422) | Done |
 | M6 AI commentary and Ask the match | Done |
 | M7 Mobile UI with loading, empty and error states, keyboard and screen-reader basics | Done |
-| G1 Redis with 2 instances | Not done |
-| G2 Innings summary | Not done |
-| Bonus features | Not done |
 
 ## API
 
