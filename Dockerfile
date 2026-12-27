@@ -5,7 +5,9 @@ RUN npm ci && npm run build
 
 FROM eclipse-temurin:25-jdk AS build
 WORKDIR /app
-COPY backend/ .
+COPY pom.xml mvnw ./
+COPY .mvn .mvn
+COPY src src
 COPY --from=web /web/dist src/main/resources/static
 RUN chmod +x mvnw && ./mvnw -q -DskipTests package
 
