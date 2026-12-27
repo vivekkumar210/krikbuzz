@@ -1,4 +1,5 @@
 package com.Krikbuzz.demo.realtime;
 
-public class Broadcaster {
+public interface Broadcaster {
+    void publish(String matchId, long ballSeq, Object message);
 }
